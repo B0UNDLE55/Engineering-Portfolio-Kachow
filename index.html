@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anirudh Venkatkrishnan - Electrical Engineering Student</title>
+<meta name="description" content="Portfolio of Anirudh Venkatkrishnan, Electrical Engineering student at Toronto Metropolitan University focused on embedded systems, PCB design and aerospace software.">
+
+<meta property="og:title" content="Anirudh Venkatkrishnan - Electrical Engineering Student">
+<meta property="og:description" content="Embedded systems, PCB design and aerospace software. Seeking Summer/Spring 2027 engineering internships.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://B0UNDLE55.github.io/portfolio/">
+
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="nav-mark" href="#top" aria-label="Home">AV.</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/B0UNDLE55" target="_blank" rel="noopener">GitHub</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="badge badge-live">
+          <span class="dot" aria-hidden="true"></span>
+          Seeking Summer / Spring 2027 Electrical, Embedded &amp; Software Internships
+        </p>
+        <h1>Anirudh Venkatkrishnan</h1>
+        <p class="role">Electrical Engineering Student, Toronto Metropolitan University<br>
+          Embedded Systems · PCB Design · Aerospace Software</p>
+        <p class="pitch">I take hardware-software systems from schematic and CAD through firmware bring-up and
+          real-world testing. Right now that means avionics PCBs, autonomous sensor hardware and an orbital
+          debris tracking pipeline.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+        </div>
+        <div class="hero-links">
+          <a href="https://github.com/B0UNDLE55" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.26.8-.58v-2.17c-3.34.73-4.04-1.41-4.04-1.41-.55-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.66-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.53.12-3.18 0 0 1-.32 3.3 1.23a11.4 11.4 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.6-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.69.81.57A12 12 0 0 0 12 .5z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/anirudh-venkatkrishnan-a797a3411" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
+          <a href="mailto:anirudhvk2308@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M2 4h20v16H2V4zm2 2v.01L12 13l8-6.99V6H4zm16 12V8.24l-8 7-8-7V18h16z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual" id="heroVisual" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="wrap">
+      <p class="eyebrow">Projects</p>
+      <h2>What I've built</h2>
+      <div class="filters" id="filters" role="tablist" aria-label="Filter projects by category"></div>
+      <div class="project-grid" id="projectGrid"></div>
+    </div>
+  </section>
+
+  <section class="section alt" id="skills">
+    <div class="wrap">
+      <p class="eyebrow">Skills</p>
+      <h2>Technical skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon" data-icon="code" aria-hidden="true"></div>
+          <h3>Languages</h3>
+          <div class="pills">
+            <span class="pill">Python</span><span class="pill">C</span><span class="pill">Embedded C</span>
+            <span class="pill">Java</span><span class="pill">HTML / CSS / JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" data-icon="chip" aria-hidden="true"></div>
+          <h3>Hardware &amp; CAD</h3>
+          <div class="pills">
+            <span class="pill">KiCad</span><span class="pill">SolidWorks</span><span class="pill">Onshape</span>
+            <span class="pill">STM32</span><span class="pill">ESP32-C3</span><span class="pill">I2C / SPI</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" data-icon="chart" aria-hidden="true"></div>
+          <h3>Data &amp; Libraries</h3>
+          <div class="pills">
+            <span class="pill">NumPy</span><span class="pill">Pandas</span><span class="pill">Kessler ML</span>
+            <span class="pill">Space-Track API</span><span class="pill">ETL Pipelines</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon" data-icon="tools" aria-hidden="true"></div>
+          <h3>Tools &amp; Workflow</h3>
+          <div class="pills">
+            <span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">VS Code</span>
+            <span class="pill">Cursor</span><span class="pill">PyCharm</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <p class="eyebrow">Experience</p>
+      <h2>Experience &amp; leadership</h2>
+      <ol class="timeline">
+        <li>
+          <span class="tl-date">Sep 2026 - Present</span>
+          <h3>B.Eng., Electrical Engineering</h3>
+          <p class="tl-org">Toronto Metropolitan University</p>
+          <p>Focus: embedded systems, circuit design, control systems, software development.</p>
+        </li>
+        <li>
+          <span class="tl-date">Aug 2026 - Present</span>
+          <h3>Retail Sales Associate</h3>
+          <p class="tl-org">Winners (TJX Canada), Markham, ON</p>
+          <p>Commended by store management for strong stakeholder communication and customer engagement during
+            corporate charity campaigns and promotional initiatives. Executed rapid inventory recovery and
+            systematic restocking workflows while handling high-volume POS operations.</p>
+        </li>
+        <li>
+          <span class="tl-date">Sep 2025 - Jan 2026</span>
+          <h3>Assistant Coding Developer</h3>
+          <p class="tl-org">Wiz Robotics, Richmond Hill, ON</p>
+          <p>Architected and authored the programming curriculum for the TAS10 robotics course, building
+            structured coding challenges and interactive lessons for block-based programming and algorithmic
+            logic. Engineered backend functionality and frontend UI components for the Wiz Learner student
+            portal, improving lesson delivery, exercise tracking and student UX.</p>
+        </li>
+        <li>
+          <span class="tl-date">2025 - Present</span>
+          <h3>Engineering teams &amp; campus leadership</h3>
+          <p class="tl-org">Toronto, ON</p>
+          <p>Member of MetRocketry (Control Systems &amp; Embedded), MARS (Robotics) and Google Developer Groups
+            (GDG) On Campus TMU. Founded and led a 15+ member school recreational soccer club.</p>
+        </li>
+      </ol>
+
+      <h3 class="sub-h">Awards &amp; certifications</h3>
+      <ul class="badge-list">
+        <li class="badge badge-award">2x Pitch &amp; Impact Catalyst Award winner, 2026</li>
+        <li class="badge badge-award">AI &amp; Machine Learning with Python Certificate, University of Toronto</li>
+        <li class="badge badge-award">Create Weekends Engineering Sampler, University of Toronto</li>
+        <li class="badge badge-award">High School Honour Society: 97% Robotics, 96% Computer Science</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt" id="about">
+    <div class="wrap">
+      <p class="eyebrow">About</p>
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>First-year Electrical Engineering (B.Eng.) student at Toronto Metropolitan University (September
+            2026 - Present) focused on embedded systems, circuit and PCB design, control systems, and software
+            engineering. Passionate about taking hardware-software systems from schematic and 3D CAD through
+            firmware bring-up and real-world testing.</p>
+          <p>Currently designing multi-layer avionics PCBs with MetRocketry, building award-winning autonomous
+            sensor-actuator hardware prototypes, and engineering orbital debris tracking pipelines in Python.
+            Actively seeking Summer/Spring 2027 engineering internship opportunities.</p>
+        </div>
+        <ul class="fact-card">
+          <li><span class="fact-icon" data-icon="pin" aria-hidden="true"></span>
+            <div><strong>Based in</strong><span>Markham / Toronto, Ontario</span></div></li>
+          <li><span class="fact-icon" data-icon="school" aria-hidden="true"></span>
+            <div><strong>Program</strong><span>B.Eng. Electrical Engineering, TMU</span></div></li>
+          <li><span class="fact-icon" data-icon="target" aria-hidden="true"></span>
+            <div><strong>Looking for</strong><span>EE / Embedded / Avionics / Software internships</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's talk</h2>
+      <p class="contact-sub">The fastest way to reach me is email. Happy to talk about internships, projects
+        or anything hardware and firmware.</p>
+      <div class="contact-actions">
+        <button class="btn btn-primary" id="copyEmailBtn" type="button" data-email="anirudhvk2308@gmail.com">
+          Copy email
+        </button>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/anirudh-venkatkrishnan-a797a3411" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/B0UNDLE55" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="toast" id="copyToast" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>© <span id="year"></span> Anirudh Venkatkrishnan</span>
+    <span class="footer-sep">·</span>
+    <a href="mailto:anirudhvk2308@gmail.com">anirudhvk2308@gmail.com</a>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">&#10005;</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="./projects.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>
